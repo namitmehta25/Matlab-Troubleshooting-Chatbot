@@ -1,6 +1,5 @@
 # 🤖 MATLAB Troubleshooting Chatbot
 
-Hackathon Project – **CS-671 (Deep Learning)**
 
 This project aims to build a chatbot that helps users troubleshoot MATLAB-related queries using deep learning. Users interact through a Streamlit-based web interface where they can ask MATLAB questions. Our system uses LangChain, Hugging Face models, and several deep learning libraries to provide relevant responses.
 
@@ -114,16 +113,8 @@ streamlit run frontend/app.py
 ## 📄 Example Queries
 [Examples queries](results/)
 
-## 👥 Team
 
-Developed as part of **CS-671 Deep Learning Hackathon**.
 
-- Bhupesh Yadav - B23200
-- Piyush Kumar - B23167
-- Asif Hoda - B23253
-- Manjeet Rai - B23152
-- Tarun Singh - B23103
-- Yashodeep - B23040
 
 ## Admin username and pass
 - username: abc
